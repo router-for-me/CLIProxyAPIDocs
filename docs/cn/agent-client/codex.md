@@ -54,8 +54,8 @@ model_reasoning_effort = "high"
 name = "cliproxyapi"
 base_url = "http://127.0.0.1:8317/v1"
 wire_api = "responses"
-http_headers = { "X-OpenAI-Actor-Authorization" = "local-proxy" }
-requires_openai_auth = true
+http_headers = { "X-OpenAI-Actor-Authorization" = "local-proxy", "X-Api-Key" = "sk-dummy" } # 这里修改为你在 CLIProxyAPI 中为 Codex 创建的 API Key
+requires_openai_auth = false
 ```
 
 auth.json:
